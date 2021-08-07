@@ -15,3 +15,5 @@ The file should look like:
   <mod>PvEArea_0.1.0</mod>
 </mods>
 ```
+
+And now you should be able to join the PvPvE Server
