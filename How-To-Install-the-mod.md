@@ -12,7 +12,7 @@ The file should look like:
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <mods>
   <mod>core_1.0.0</mod>
-  <mod>PvEArea_0.1.0</mod>
+  <mod>PvPvE</mod>
 </mods>
 ```
 
