@@ -4,7 +4,7 @@ Download and copy the mpk to the folder
 
 `C:\Users\<user>\Documents\AtomicTorchStudio\CryoFall\Mods`
 
-And add in the `C:\Users\<user>\Documents\AtomicTorchStudio\CryoFall\ModsConfig.xml` the following entry `<mod>PvEArea_0.1.0</mod>`
+And add in the `C:\Users\<user>\Documents\AtomicTorchStudio\CryoFall\ModsConfig.xml` the following entry `<mod>PvPvE</mod>`
 
 The file should look like:
 
