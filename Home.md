@@ -1,1 +1,1 @@
--
+- [How To Install the mod](https://github.com/fabianblum/CryoFall_PvPvEMod/wiki/How-To-Install-the-mod)
