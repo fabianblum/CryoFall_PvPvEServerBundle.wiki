@@ -1,4 +1,4 @@
-Download the latest mpk: https://github.com/fabianblum/CryoFall_PvPvEMod/releases/latest/download/PvPvE.mpk
+Download the latest mpk: https://github.com/fabianblum/CryoFall_PvPvEServerBundle/releases/latest/download/PvPvE.mpk
 
 Download and copy the mpk to the folder
 
