@@ -4,7 +4,7 @@ Download and copy the mpk to the folder
 
 `C:\Users\<user>\Documents\AtomicTorchStudio\CryoFall\Mods`
 
-And add in the `C:\Users\<user>\Documents\AtomicTorchStudio\CryoFall\ModsConfig.xml` the following entry `<mod>PvPvE</mod>`
+And add in the `C:\Users\<user>\Documents\AtomicTorchStudio\CryoFall\ModsConfig.xml` the following entry `<mod>PvPvEServerBundle</mod>`
 
 The file should look like:
 
@@ -12,7 +12,7 @@ The file should look like:
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <mods>
   <mod>core_1.0.0</mod>
-  <mod>PvPvE</mod>
+  <mod>PvPvEServerBundle</mod>
 </mods>
 ```
 
