@@ -17,6 +17,7 @@ The file should look like:
 ```
 
 **It is not working**
+
 Sometimes Cryofall checks not the documents directory for mods. In this case also check the path `C:\Users\<user>\AppData\Local\AtomicTorchStudio\CryoFall\Mods`
 
 Still not working
