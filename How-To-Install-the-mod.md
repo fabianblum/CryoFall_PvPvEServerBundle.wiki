@@ -16,4 +16,10 @@ The file should look like:
 </mods>
 ```
 
+**It is not working**
+Sometimes Cryofall checks not the documents directory for mods. In this case also check the path `C:\Users\<user>\AppData\Local\AtomicTorchStudio\CryoFall\Mods`
+
+Still not working
+If its still not working enable the Dev Console in the game. Restart the game and open the console `~` scroll to the very upper there you should see the Mod path the game is checking. Place you mod there.
+
 And now you should be able to join the PvPvE Server
